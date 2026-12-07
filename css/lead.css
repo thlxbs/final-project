@@ -1,0 +1,66 @@
+.leads {
+  max-width: 1640px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  font-family: Arial, sans-serif;
+}
+
+.lead h2 {
+  font-size: 40px;
+  font-weight: 400;
+  margin: 0 0 8px;
+}
+
+.sub {
+  font-size: 20px;
+  margin: 0 0 30px;
+}
+
+.lead-form {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 24px;
+}
+
+.lead-form input {
+  height: 64px;
+  padding: 0 24px;
+  border: 1px solid rgb(197, 197, 197);
+  border-radius: 10px;
+  font-size: 17px;
+}
+
+.lead-form button {
+  height: 64px;
+  padding: 0 44px;
+  border: 0;
+  border-radius: 50px;
+  background: #1a4fa3;
+  color: #fff;
+  font-size: 17px;
+}
+
+.agree {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 10px;
+  width: 100%;
+  font-size: 15px;
+}
+
+.blank {
+  color: #1a4fa3;
+  text-decoration: none;
+}
+
+.msg {
+  width: 100%;
+  margin: 0;
+}

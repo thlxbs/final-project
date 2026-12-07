@@ -1,0 +1,51 @@
+.stages {
+    max-width: 1200px;
+    margin: 70px 0 0 155px;
+    padding: 60px 24px;
+    font-family: Arial, sans-serif;
+    color: #2b2b2b;
+}
+
+h2 {
+    font-size: 44px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0 0 60px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 321px 247px 247px 247px;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.main img {
+    width: 82px;
+    height: 87px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.main h3 {
+    font-size: 22px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.item h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 16px;
+}
+
+.item p {
+    font-size: 15px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.item a {
+    font-size: 17px;
+    color: #1a4fa3;
+}

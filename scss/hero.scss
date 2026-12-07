@@ -1,0 +1,51 @@
+.hero {
+    width: 1640px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    color: #181818;
+    margin-left: 106px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 55px;
+    width: 1162px;
+    height: 165px;
+}
+
+.list {
+    display: flex;
+    align-items: baseline;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 40px 370px 0 106px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.list__item {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    flex: 1;
+}
+
+.list__num {
+    font-size: 56px;
+    line-height: 1;
+    font-weight: 300;
+}
+
+.list__text {
+    max-width: 150px;
+    padding-top: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.list__note {
+    max-width: 300px;
+    margin: 24px 247px 0 auto;
+    font-size: 12px;
+    line-height: 1.4;
+    font-family: Arial, Helvetica, sans-serif;
+}

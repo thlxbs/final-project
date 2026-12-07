@@ -1,0 +1,40 @@
+.price {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: flex-end;
+  gap: 40px;
+  max-width: 1680px;
+  margin: 170px;
+}
+
+.price__text {
+  width: 396px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.price__text p {
+  margin: 0 0 20px;
+}
+
+.price__media h2 {
+  color: #181818;
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 38px;
+}
+
+.price__media img {
+  width: 634px;
+  height: 394px;
+}
+
+.price__btn {
+  background-color: #2b59c3;
+  border-radius: 5px;
+  width: 416px;
+  height: 93px;
+}

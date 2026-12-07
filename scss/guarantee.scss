@@ -1,0 +1,30 @@
+.guarantee {
+    background: url("../img/Rectangle\ 32.png");
+    max-width: 1640px;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    padding: 250px 100px 60px;
+}
+
+h2 {
+    font-size: 48px;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+ol {
+    display: flex;
+    gap: 30px;
+    padding: 0;
+}
+
+li {
+    width: 20%;
+    margin-left: 35px;
+    font-size: 14px;
+}
+
+li::marker {
+    content: counter(list-item) " ";
+    font-size: 48px;
+}

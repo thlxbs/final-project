@@ -1,0 +1,100 @@
+.footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 24px 30px;
+    font-family: Arial, sans-serif;
+}
+
+.title {
+    font-size: 36px;
+    font-weight: 400;
+}
+
+.top {
+    display: flex;
+    gap: 125px;
+    margin-bottom: 80px;
+}
+
+form {
+    width: 445px;
+}
+
+form input {
+    width: 100%;
+    height: 71px;
+    box-sizing: border-box;
+    padding: 0 30px;
+    margin-bottom: 10px;
+    border: 1px solid #555;
+    border-radius: 10px;
+}
+
+form .check {
+    width: 16px;
+    height: 16px;
+    margin: 0 8px 0 0;
+}
+
+form label {
+    display: block;
+    margin: 5px 0 45px;
+    font-size: 14px;
+}
+
+.policy {
+    color: #1a4fa3;
+    text-decoration: none;
+}
+
+form button {
+    width: 224px;
+    height: 66px;
+    background: #1a4fa3;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.contacts {
+    font-size: 22px;
+}
+
+.phone,
+.email {
+    color: #000;
+    text-decoration: none;
+}
+
+.cards {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.card {
+    padding: 8px 12px 12px;
+    background: #1a4fa3;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 22px;
+    text-decoration: none;
+}
+
+.contacts p {
+    margin: 0 0 18px;
+}
+
+.card p {
+    margin: 0 0 18px;
+}
+
+.card span {
+    font-size: 12px;
+}
+
+.copy {
+    margin-top: 70px;
+}

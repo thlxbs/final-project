@@ -1,0 +1,18 @@
+* {
+    max-width: 1680px;
+    // margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import "header";
+@import "home";
+@import "hero";
+@import "price";
+@import "brands";
+@import "guide";
+@import "leads";
+@import "stages";
+@import "compare";
+@import "guarantee";
+@import "footer";
