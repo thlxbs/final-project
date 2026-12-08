@@ -34,10 +34,11 @@ h2 {
     width: 350px;
 }
 
-.lead-form button {
+.lead-form__button {
     width: 228px;
     height: 64px;
-    padding: 0 44px;
+    padding: 24px 48px;
+    text-decoration: none;
     border: 0;
     border-radius: 50px;
     background: #1a4fa3;

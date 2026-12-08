@@ -28,13 +28,13 @@
             <h1 class="header-main__title">Вам нужен фирменный стиль или ребрендинг?</h1>
             <p class="header-main__text">Разработаем в срок от 10-ти дней</p>
             <div class="header-main__btns">
-                <button class="header-main__btn">Портфолио</button>
-                <button class="header-main__btn">Оставить заявку</button>
+                <a class="header-main__btn" href="#brands">Портфолио</a>
+                <a class="header-main__btn" href="#lead">Оставить заявку</a>
             </div>
         </div>
     </header>
     <main>
-        <section class="home">
+        <section class="home" id="home">
             <p class="home-title">Что такое фирменный стиль</p>
             <div class="home-head">
                 <img class="home-img" src="./img/Rectangle 7.png" alt="">
@@ -80,24 +80,24 @@
                 </p>
             </div>
         </section>
-        <section class="price">
+        <section class="price" id="price">
             <div class="price__text">
                 <p>Каждая задача по разработке фирменного стиля уникальна для нас — это новый вызов и новые эмоции. Мы
                     принципиально не предлагаем вам стандартизированные пакеты “эконом”, “стандарт” или “премиум”, мы не
                     штампуем, мы - создаем.</p>
                 <p>Стоимость разработки фирменного стиля в нашем агентстве начинается от 120 000 руб., финальную планку
                     без брифинга определить невозможно - давайте созвонимся и обсудим ваш проект!</p>
-                <a href="#bonus" class="price__btn">
+                <a href="#brands" class="price__btn">
                     Каждый клиент нашего агентства получает приятный бонус на финише проекта, о котором мы расскажем
                     ниже ▼
                 </a>
             </div>
             <div class="price__media">
                 <h2>Сколько стоит фирменный стиль?</h2>
-                <img src="./img/Rectangle 20.png" alt="">
+                <img src="./img/Rectangle 20 .png" alt="">
             </div>
         </section>
-        <section class="brands">
+        <section class="brands" id="brands">
             <div class="amperia">
                 <img class="amperia-img" src="./img/amperia.png" alt="">
                 <div class="project">
@@ -145,7 +145,10 @@
 
             <div class="guidelines__row">
                 <div class="guidelines__image">
-                    <img src="./img/Rectangle 69.png" alt="">
+                    <picture>
+                        <source media="(max-width: 480px)" srcset="./img/guide-small.png">
+                        <img src="./img/guide-big.png" alt="">
+                    </picture>
                 </div>
 
                 <div class="guidelines__text">
@@ -167,14 +170,14 @@
                 </div>
             </div>
         </section>
-        <section class="leads">
+        <section class="leads" id="lead">
             <h2>Оставьте заявку на разработку вашего продукта</h2>
             <p class="sub">Наши эксперты свяжутся с вами в ближайшее время</p>
 
             <form class="lead-form">
                 <input class="lead-form__input" type="text" placeholder="Ваше Имя">
                 <input class="lead-form__input" type="tel" placeholder="+7 (999) 999-99-99">
-                <button>Оставить заявку</button>
+                <a class="lead-form__button" href="#lead">Оставить заявку</a>
 
                 <label class="agree">
                     <input class="inp" type="checkbox">
@@ -331,15 +334,15 @@
                     <input type="tel" placeholder="+7 (999) 999-99-99">
                     <label>
                         <input class="check" type="checkbox">
-                        Я принимаю <a class="policy" href="">условия передачи персональных данных</a>
+                        Я принимаю <a class="policy" href="#home">условия передачи персональных данных</a>
                     </label>
                     <button>Оставить заявку</button>
                 </form>
 
                 <div class="contacts">
                     <h2 class="title">Контакты</h2>
-                    <p><a class="phone" href="tel:84951563911">8 (495) 156-39-11</a></p>
-                    <p><a class="email" href="mailto:brand@free-creative.com">brand@free-creative.com</a></p>
+                    <p><a class="phone" href="">8 (495) 156-39-11</a></p>
+                    <p><a class="email" href="">brand@free-creative.com</a></p>
                     <p>Москва, Садовническая улица 69</p>
                 </div>
             </div>
